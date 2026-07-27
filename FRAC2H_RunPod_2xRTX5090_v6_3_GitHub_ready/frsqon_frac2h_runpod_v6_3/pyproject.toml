@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frsqon-frac2h-runpod"
+version = "0.6.3"
+description = "FRAC-2H v6.3 fixed-budget confirmatory pipeline for a RunPod 2x RTX 5090 pod"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.13",
+  "pandas>=2.2",
+  "matplotlib>=3.8",
+  "sentencepiece>=0.2.0",
+  "pyyaml>=6.0",
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["frsqon_final*", "frsqon_runpod*"]
